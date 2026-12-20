@@ -30,4 +30,6 @@ What happens if you delete a message while it’s being delivered? In my JavaScr
 
 ![C++, C, Python, JavaScript, Node.js, Express, MongoDB, React, Git and Linux](https://skillicons.dev/icons?i=cpp,c,py,js,nodejs,express,mongodb,react,git,linux&perline=10)
 
-<!-- SNAKE -->
+### GitHub contributions
+
+![My GitHub contribution snake](assets/snake.svg)
