@@ -72,7 +72,20 @@ I simulate a two-second delivery delay. Before marking the message as delivered,
 
 **1528** peak Codeforces rating · **Specialist** at peak · **600+** problems solved across platforms
 
-[Codeforces](https://codeforces.com/profile/vellacoder1) · [LeetCode](https://leetcode.com/u/Animesh_2802/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/animeshcy36g?tab=activity)
+## Connect With Me
+
+<div align="center">
+<table>
+<tr>
+  <td align="center"><a href="https://www.linkedin.com/in/animesh-chanani-609263313/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn"><br>LinkedIn</a></td>
+  <td align="center"><a href="https://codeforces.com/profile/vellacoder1"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" width="40" height="40" alt="Codeforces"><br>Codeforces</a></td>
+  <td align="center"><a href="https://leetcode.com/u/Animesh_2802/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="40" height="40" alt="LeetCode"><br>LeetCode</a></td>
+  <td align="center"><a href="https://www.geeksforgeeks.org/profile/animeshcy36g?tab=activity"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" width="40" height="40" alt="GFG"><br>GFG</a></td>
+  <td align="center"><a href="mailto:animesh_c@ee.iitr.ac.in"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email"><br>Email</a></td>
+</tr>
+</table>
+</div>
+
 
 ## Campus co-op
 
